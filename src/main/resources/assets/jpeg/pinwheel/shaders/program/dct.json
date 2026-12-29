@@ -1,0 +1,6 @@
+{
+  "compute": "jpeg:dct",
+  "required_features": [
+    "compute"
+  ]
+}

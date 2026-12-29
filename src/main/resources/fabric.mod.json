@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "jpeg",
+	"version": "${version}",
+	"name": "Jpeg",
+	"description": "Makes your game look like POOP",
+	"authors": [
+		"Redcat_XVIII"
+	],
+	"contact": {},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/jpeg/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"net.red.jpeg.client.JpegClient"
+		],
+		"modmenu": [
+			"net.red.jpeg.client.config.JpegModMenu"
+		]
+	},
+	"mixins": [
+		"jpeg.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"veil": ">=4.5.2"
+	}
+}
