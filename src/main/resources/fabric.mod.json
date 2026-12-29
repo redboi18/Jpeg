@@ -7,7 +7,9 @@
 	"authors": [
 		"Redcat_XVIII"
 	],
-	"contact": {},
+	"contact": {
+		"issues": "https://github.com/redboi18/Jpeg/issues"
+	},
 	"license": "CC0",
 	"icon": "assets/jpeg/icon.png",
 	"environment": "*",
@@ -27,6 +29,7 @@
 		"minecraft": "~1.21.1",
 		"java": ">=21",
 		"fabric-api": "*",
-		"veil": ">=4.5.2"
+		"veil": ">=4.5.2",
+		"cloth-config": "*"
 	}
 }
