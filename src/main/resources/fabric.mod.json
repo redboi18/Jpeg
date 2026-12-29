@@ -8,7 +8,7 @@
 		"Redcat_XVIII"
 	],
 	"contact": {},
-	"license": "All-Rights-Reserved",
+	"license": "CC0",
 	"icon": "assets/jpeg/icon.png",
 	"environment": "*",
 	"entrypoints": {
