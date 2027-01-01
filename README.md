@@ -1,1 +1,1 @@
-Feel free to make a PR that adds translations
+Wait where did the quality go?
